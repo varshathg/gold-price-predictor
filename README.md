@@ -26,3 +26,51 @@ This project predicts short-term gold price movement direction using:
 ---
 
 ## Project structure
+gold-price-predictor/
+├── data/
+│   └── gold_prices.csv
+├── notebooks/
+│   ├── exploration.ipynb
+│   └── lstm_model.ipynb
+├── src/
+│   ├── features.py
+│   ├── model.py
+│   └── predict.py
+├── app.py
+├── requirements.txt
+└── README.md
+
+## Quick start
+
+```bash
+git clone https://github.com/varshathg/gold-price-predictor
+cd gold-price-predictor
+pip install -r requirements.txt
+python app.py
+```
+
+## Features used
+
+- Simple and exponential moving averages (7, 14, 21 day)
+- Relative Strength Index (RSI-14)
+- MACD and signal line
+- Bollinger Band width
+- Volume change percentage
+
+## Tech stack
+
+Python · XGBoost · scikit-learn · pandas · numpy · Flask · Matplotlib
+
+## Roadmap
+
+- [ ] Add Streamlit dashboard for live visualization
+- [ ] Incorporate news sentiment as a feature
+- [ ] Deploy to Railway with public API endpoint
+
+---
+
+## Author
+
+**Varshath Gannaram** · [GitHub](https://github.com/varshathg) · [nebulance.in](https://nebulance.in)
+
+
